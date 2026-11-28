@@ -1,0 +1,65 @@
+# Deus Ex: Human Revolution - Director's Cut
+DXHR_01	First Takedown	Perform your first Takedown. Civilians don't count, so be nice.
+DXHR_02	Opportunist	Perform 50 takedowns within the same playthrough. (Civilians don't count.)
+DXHR_03	First Hack	Perform your first Hack successfully.
+DXHR_04	Hax0r1!	Successfully hack 50 devices within the same playthrough.
+DXHR_05	Transhumanist	Fully upgrade your first augmentation of choice.
+DXHR_06	Consciousness is Over-rated	Knock out 100 enemies in a single playthrough.
+DXHR_07	Up the Ante!	Upgrade your first weapon of choice.
+DXHR_08	Trooper	Complete Deus Ex: Human Revolution - Director's Cut.
+DXHR_09	Legend	Complete Deus Ex: Human Revolution - Director's Cut at its hardest setting without ever changing the difficulty.
+DXHR_10	Deus Ex Machina	Experience all the different endings that Deus Ex: Human Revolution - Director's Cut has to offer.
+DXHR_11	Pacifist	Complete Deus Ex: Human Revolution - Director's Cut without anyone dying by your hand. (Boss fights don't count.)
+DXHR_12	Foxiest of the Hounds	Complete Deus Ex: Human Revolution - Director's Cut without setting off any alarms.
+DXHR_13	Doctorate	Read all 29 XP books within a single playthrough.
+DXHR_14	Lesser Evil	Deal with Mr. Carella's indiscretion.
+DXHR_15	Motherly Ties	Put a grieving mother's doubts to rest.
+DXHR_16	Cloak & Daggers	Deal with the man in the shadows.
+DXHR_17	Smash the State	Help Officer Nicholas take out the trash.
+DXHR_18	Acquaintances Forgotten	Follow Pritchard's lead to uncover the truth.
+DXHR_19	Bar Tab	Help the Hive Bartender settle a tab.
+DXHR_20	Rotten Business	Help a lady in the oldest of professions clean house.
+DXHR_21	Shanghai Justice	It may take some sleuthing, but justice must be served.
+DXHR_22	Corporate Warfare	Protect a client's interests by performing a less-than-hostile takeover.
+DXHR_23	Talion A.D.	Descend into the bowels of an urban jungle and confront a warrior-priest.
+DXHR_24	Gun Nut	Fully upgrade one of your weapons.
+DXHR_25	Ghost	You made it through an entire hostile area without so much as a squeak.
+DXHR_26	The Bull	You defeated Lawrence Barrett, elite member of a secret mercenary hit squad.
+DXHR_27	The Mantis	You defeated Yelena Fedorova, elite member of a secret mercenary hit squad.
+DXHR_28	The Snake	You defeated Jaron Namir, Leader of Belltower's Elite Special Operations Unit.
+DXHR_29	The End	You defeated Zhao Yun Ru and destroyed the Hyron Project.
+DXHR_30	Old School Gamer	You found all the hidden story items in Megan's office. Point and Click much?
+DXHR_31	Unforeseen Consequence	You convinced Zeke Sanders to let his hostage go.
+DXHR_32	The Desk Job	You convinced Wayne Haas to let you into the morgue.
+DXHR_33	Yes Boss	You had an argument with your boss, David Sarif, and won.
+DXHR_34	Darker Shades	You convinced a fast-talking bartender to let you see Tong Si Hung.
+DXHR_35	The Throwdown	You convinced the smooth-talking politician Bill Taggart to tell the truth in public.
+DXHR_36	The Last Straw	You talked Doctor Isaias Sandoval out of suicide.
+DXHR_37	The Final Countdown	You showed millionaire Hugh Darrow that his logic was flawed.
+DXHR_38	The D Project	You watched the entire credit list and saw the surprise at the end.
+DXHR_39	Good Soul	Against all odds, you saved Faridah Malik's life.
+DXHR_40	Hangar 18	You found and read the secret message. Now you know too much...
+DXHR_41	Sentimental Value	You kept Megan's bracelet for yourself. Apparently, letting go really is the hardest part.
+DXHR_42	The Take	Greedy bastard. You accepted O'Malley's blood money and let him go.
+DXHR_43	Guardian Angel	You paid poor Jaya's debt in full. How very... humane... of you.
+DXHR_44	Lucky Guess	Next time, Jacob better use a more complex code to arm his bombs.
+DXHR_45	Kevorkian Complex	You granted a dying man his final request.
+DXHR_46	The Fall	You sent Diamond Chan on the trip of a lifetime.
+DXHR_47	Super Sleuth	You really nailed your case against Lee Hong.
+DXHR_48	Ladies Man	You convinced Mengyao to spill the beans on the mysterious Hyron Project.
+DXHR_49	Basketball	Seems you like playing with balls, eh?
+DXHR_50	Good Samaritan	You replaced the power supply on a damaged stasis pod, saving the occupant's life.
+DXHR_51	Never Forget	You revisited the site where Belltower discovered and captured you.
+DXHR_52	Out of the Frying Pan	You made it off the boat... but to what end?
+DXHR_53	The Learn'd Scholar	When the proofs, the figures, were ranged in columns before me...
+DXHR_54	All of the Above	You managed to save Dr. Kavanagh and all the prisoners, too.
+DXHR_55	Back Stage Pass	You gained access to Quinn's secret store.
+DXHR_56	Apex Predator	You performed a takedown on Burke without being detected.
+DXHR_57	That Old Adage	Apparently, your CASIE augmentation doesn't work on everyone...
+DXHR_58	Factory Zero	You survived Hei Zhen Zhu and Rifleman Bank Station using no Praxis kits, weapons, grenades or mines. Whoa.
+DXHR_59	Never Stop Looking	You escaped Rifleman Bank Station. Nothing will stop you from finding Megan now.
+DXHR_60	Right Back Atcha!	Kill an enemy with their own grenade.
+DXHR_61	Heed My Words	You have created and shared an infolog on Miiverse.
+DXHR_62	Who's the Boyscout Now, Pilgrim!	You have bested Lawrence Barrett without using any weapons or grenades.
+DXHR_63	I'm Just Toying with You	You have dealt with Yelena Fedorova without using any weapons or grenades.
+DXHR_64	Didn't Even Break a Sweat	You have crushed Jaron Namir without using any weapons or grenades.

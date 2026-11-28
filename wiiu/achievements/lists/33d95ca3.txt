@@ -1,0 +1,40 @@
+# Skylanders SWAP Force
+SSF_01	Welcome To Woodburrow	Complete Mount Cloudbreak on any difficulty.
+SSF_02	Chieftess Rescued	Complete Cascade Glade on any difficulty.
+SSF_03	Swamp Secured	Complete Mudwater Hollow on any difficulty.
+SSF_04	Ruins Romped	Complete Rampant Ruins on any difficulty.
+SSF_05	Glumshanks De-Evilized	Complete Jungle Rumble on any difficulty.
+SSF_06	Lawman	Complete Iron Jaw Gulch on any difficulty.
+SSF_07	New Law in Town	Complete Motleyville on any difficulty.
+SSF_08	Squid Squabble	Complete Twisty Tunnels on any difficulty.
+SSF_09	Vexed Viper	Complete Serpent's Peak on any difficulty.
+SSF_10	Cold Caravan	Complete Boney Islands on any difficulty.
+SSF_11	Snowball Fight!	Complete Winter Keep on any difficulty.
+SSF_12	Blizzard Bailout	Complete Frostfest Mountains on any difficulty.
+SSF_13	Puppet Master Pounded	Complete Mesmeralda's Show on any difficulty.
+SSF_14	Woods Wetted	Complete Fantasm Forest on any difficulty.
+SSF_15	Kastle Krashed	Complete Kaos' Fortress on any difficulty.
+SSF_16	Kalamity Averted	Complete Motherly Mayhem on any difficulty.
+SSF_17	Kaos Quashed	Complete Cloudbreak Core on any difficulty.
+SSF_18	Boom!	Light the fireworks in Woodburrow.
+SSF_19	Perch Plunge	Dive off the tree in Woodburrow.
+SSF_20	Champion of Skylands	Complete every main chapter of Story Mode on any difficulty.
+SSF_21	Times are Hard	Complete every main chapter of Story Mode on Hard.
+SSF_22	Knight of Nightmares	Complete every main chapter of Story Mode on Nightmare.
+SSF_23	Newsworthy	Read the Message of the Day on the Woodburrow signpost (needs to be online).
+SSF_24	Golem Graveyard	Defeat 10 Golems.
+SSF_25	Race to the Finish	Complete a Time Attack level.
+SSF_26	Mad Dash	Earn 3 stars in a Time Attack level.
+SSF_27	Speed Demon	Earn 3 stars in 3 Time Attack levels.
+SSF_28	Fastest One Around	Earn 3 stars in 17 Time Attack levels.
+SSF_29	Reach for the Sky	Complete a Score Mode level.
+SSF_30	Racking Up the Points	Earn 3 stars in a Score Mode level.
+SSF_31	High Roller	Earn 3 stars in 3 Score Mode levels.
+SSF_32	Winning Streak	Earn 3 stars in 17 Score Mode levels.
+SSF_33	New Challenger	Complete a Bonus Mission.
+SSF_34	Up and Coming	Earn 3 stars in a Bonus Mission.
+SSF_35	Rising Star	Earn 3 stars in 3 Bonus Missions.
+SSF_36	Heroic Champion	Earn 3 stars in 5 Bonus Missions.
+SSF_37	Slings and Arrows	Complete a Team Survival Arena level.
+SSF_38	Enduring the Onslaught	Earn 3 stars in a Team Survival Arena level.
+SSF_39	Coming out Ahead	Earn 3 stars in 3 Team Survival Arena levels.

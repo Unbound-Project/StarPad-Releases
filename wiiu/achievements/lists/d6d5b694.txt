@@ -1,0 +1,81 @@
+# Minecraft: Wii U Edition
+openInventory	Taking Inventory	Open your inventory.
+mineWood	Getting Wood	Punch a tree until a block of Wood pops out.
+buildWorkBench	Benchmarking	Craft a workbench with four blocks of Wooden Planks.
+buildPickaxe	Time to Mine!	Use Planks and Sticks to make a Pickaxe.
+buildFurnace	Hot Topic	Construct a Furnace out of eight Cobblestone blocks.
+acquireIron	Acquire Hardware	Smelt an Iron Ingot.
+buildHoe	Time to Farm!	Make a Hoe.
+makeBread	Bake Bread	Turn Wheat into Bread.
+bakeCake	The Lie	Bake a Cake using: Wheat, Sugar, Milk and Eggs.
+buildBetterPickaxe	Getting an Upgrade	Construct a better Pickaxe.
+cookFish	Delicious Fish	Catch and cook Fish!
+onARail	On A Rail	Travel by Minecart to a point at least 500m in a single direction from where you started.
+buildSword	Time to Strike!	Use Planks and Sticks to make a Sword.
+killEnemy	Monster Hunter	Attack and destroy a monster.
+killCow	Cow Tipper	Harvest some Leather.
+flyPig	When Pigs Fly	Use a Saddle to ride a Pig, and then have the Pig get hurt from fall damage while riding it.
+leaderOfThePack	Leader of the Pack	Befriend five Wolves.
+MOARTools	MOAR Tools	Construct one type of each tool.
+dispenseWithThis	Dispense With This	Construct a Dispenser.
+InToTheNether	Into The Nether	Construct a Nether Portal.
+eatPorkChop	Pork Chop	Cook and eat a Pork Chop.
+play100Days	Passing the Time	Play for 100 days.
+arrowKillCreeper	Archer	Kill a Creeper with Arrows.
+snipeSkeleton	Sniper Duel	Kill a Skeleton with an Arrow from more than 50 meters.
+diamonds	DIAMONDS!	Acquire Diamonds with your iron tools.
+ghast	Return to Sender	Destroy a Ghast with a Fireball.
+blazeRod	Into Fire	Relieve a Blaze of its rod.
+potion	Local Brewery	Brew a Potion.
+theEnd	The End?	Enter an End Portal.
+theEnd2	The End.	Kill the Enderdragon.
+enchantments	Enchanter	Construct an Enchantment Table.
+overkill	Overkill	Deal nine hearts of damage in a single hit.
+bookcase	Librarian	Build some Bookshelves to improve your Enchantment Table.
+adventuringTime	Adventuring Time	Discover 17 of the 40 different biomes.
+repopulation	Repopulation	Breed two Cows with Wheat.
+diamondsToYou	Diamonds to you!	Throw Diamonds at another player.
+theHaggler	The Haggler	Mine or purchase 30 Emeralds.
+potPlanter	Pot Planter	Craft and place a Flower Pot.
+itsASign	It's a Sign!	Craft and place a Sign.
+ironBelly	Iron Belly	Stop starvation using Rotten Flesh.
+haveAShearfulDay	Have a Shearful Day	Use Shears to obtain Wool from a Sheep.
+rainbowCollection	Rainbow Collection	Gather all 16 colors of Wool.
+stayingFrosty	Stayin' Frosty	Swim in Lava while having the Fire Resistance effect.
+chestfulOfCobblestone	Chestful of Cobblestone	Mine 1,728 Cobblestone and place it in a Chest.
+renewableEnergy	Renewable Energy	Smelt Wood Trunks using Charcoal to make more Charcoal.
+musicToMyEars	Music to my Ears	Play a Music Disc in a Jukebox.
+bodyGuard	Body Guard	Create an Iron Golem.
+ironMan	Iron Man	Wear a full suit of Iron Armor.
+zombieDoctor	Zombie Doctor	Cure a Zombie Villager.
+lionTamer	Lion Tamer	Tame an Ocelot.
+spawnWither	The Beginning?	Spawn the Wither.
+killWither	The Beginning.	Kill the Wither.
+fullBeacon	Beaconator	Create and fully power a Beacon.
+overpowered	Overpowered	Eat a Notch Apple.
+theDyeOutfit	Tie Dye Outfit	Dye all 4 unique pieces of Leather Armor.
+trampoline	Trampoline	Bounce 30 blocks upward off a Slime Block.
+theEndAgain	The End... Again...	Respawn the Enderdragon.
+youNeedAMint	You Need a Mint	Collect Dragon's Breath in a Glass Bottle.
+superSonic	Super Sonic	Use an Elytra to fly through a 1 by 1 gap while moving faster than 40 m/s.
+drySpell	Dry Spell	Dry a Sponge in a Furnace.
+freeDiver	Free Diver	Stay underwater for 2 minutes.
+superFuel	Super Fuel	Power a Furnace with Lava.
+saddleUp	Saddle Up	Tame a Horse.
+tasteOfYourOwnMedicine	Taste of Your Own Medicine	Poison a Witch with a Splash Potion.
+beamMeUp	Beam Me Up	Teleport over 100 meters from a single throw of an Ender Pearl.
+mapRoom	Map Room	Place a fully explored Map into an Item Frame.
+camouflage	Camouflage	Kill a Mob while wearing the same type of Mob Head.
+theDeepEnd	The Deep End	Defeat an Elder Guardian.
+greatViewFromUpHere	Great View From Up Here	Levitate up 50 blocks from the attacks of a Shulker.
+changeOfSheets	Change of Sheets	Dye your bed a different color.
+cheatingDeath	Cheating Death	Use the Totem of Undying to cheat death.
+soIGotThatGoingForMe	So I Got That Going For Me...	Lead a Caravan containing at least 5 Llamas.
+letItGo	Let It Go!	Walk across the surface of a deep ocean by freezing the water with Frost Walker boots.
+feelingIll	Feeling Ill	Defeat an Evoker.
+_1234Pickle	One Pickle, Two Pickle, Sea Pickle, Four	Place four Sea Pickles in one block.
+alternativeFuel	Alternative Fuel	Use a Dried Kelp block as fuel in a furnace.
+moskstraumen	Moskstraumen	Activate a Conduit.
+castaway	Castaway	Eat nothing but Kelp for 3 days.
+sleepWithTheFishes	Sleep with the Fishes	Stay underwater for one full day without using potions.
+echolocation	Echolocation	Bribe a Dolphin.

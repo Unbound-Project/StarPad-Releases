@@ -1,0 +1,56 @@
+# Assassin's Creed III
+AC3_01	Rude Awakening	Re-Enter the Animus.
+AC3_02	Daddy Dearest	Complete Present - Stadium.
+AC3_03	Criss Cross	Complete Present - Skyscraper.
+AC3_04	The End is Nigh	Complete Present - Abstergo.
+AC3_05	No Good Deed Goes Unpunished	Open the Temple Door and learn Desmond's fate.
+AC3_06	Mystery Guest	Complete Sequence 1 & 2.
+AC3_07	How D'ya Like Them Apples	Complete Sequence 3.
+AC3_08	Heroes are Born	Complete Sequence 4.
+AC3_09	The Day the Templars Cried	Complete Sequence 5.
+AC3_10	Tea is for Englishmen	Complete Sequence 6.
+AC3_11	The Whites of Their Eyes	Complete Sequence 7.
+AC3_12	Caged Wolf	Complete Sequence 8.
+AC3_13	Two if by Sea	Complete Sequence 9.
+AC3_14	Grim Expectations	Complete Sequence 10.
+AC3_15	Difficult End	Complete Sequence 11.
+AC3_16	The Sum of Truth	Complete Sequence 12.
+AC3_17	Perfectionist	Complete 100% of all main mission constraints.
+AC3_18	An Extraordinary Man	Complete the Encyclopedia of the Common Man.
+AC3_19	Patent Not Pending	Craft one of Franklin's inventions to decorate your Manor.
+AC3_20	House Party	Recruit any of the Artisans and see them settled on the Homestead.
+AC3_21	A Complete Set	See all the optional characters settled at the Homestead.
+AC3_22	Original Gamer	Win a game of Fanorona, Morris and Bowls on the Homestead.
+AC3_23	Bring Down the House	Explore Fort Wolcott.
+AC3_24	Kidd Gloves	Uncover the mystery of Oak Island.
+AC3_25	All Washed Up	Complete all Naval Missions aboard the Aquila.
+AC3_26	Entrepreneur, not Pirate!	Complete all 12 Privateer Contracts.
+AC3_27	Tumblehome	Upgrade the Aquila.
+AC3_28	By Invitation Only	Be invited to join a Club.
+AC3_29	In Good Standing	Complete all challenges for any of the Clubs.
+AC3_30	Man of the People	Liberate all districts in Boston OR New York.
+AC3_31	Monopoly Man	Send a convoy to Boston, New York and the Frontier.
+AC3_32	Head in the Cloud	Find all pivots and sync the Animus to the Cloud.
+AC3_33	Blowing in the Wind	Retrieve every page for one of Ben Franklin's Almanacs.
+AC3_34	Completionist	Complete ALL progress tracker grid entries.
+AC3_35	Multitasking	Complete 50% of the Progress Tracker entries.
+AC3_36	Spit Roast	Perform a double assassination using a musket.
+AC3_37	Circus Act	Kill 15 guards with a single cannon shot.
+AC3_38	Predator	Hang 5 enemies by using rope darts.
+AC3_39	Prince of Thieves	Loot a convoy without killing any of its guards.
+AC3_40	Whit's fur ye'll no go by ye!	Block a firing line 5 times by using a human shield.
+AC3_41	Jager Bomb	After becoming fully Notorious, kill 10 Jagers before losing your notoriety.
+AC3_42	Magna cum Laude	Have a Trainee reach the Assassin Rank.
+AC3_43	Coureur des Bois	Exchange undamaged pelts at all different general stores.
+AC3_44	Eye Witness	Witness a predator killing an enemy.
+AC3_45	Fin	Complete each of the epilogue missions unlocked after the credits roll.
+AC3_55	Uniquely Familiar	The Tyranny of King Washington: Receive an unexpected gift.
+AC3_56	A Wolf in Sheep's Clothing	The Tyranny of King Washington: Kill 25 enemies while staying cloaked.
+AC3_57	Frontiersman	The Tyranny of King Washington: Reach 100% synchronization in the Frontier.
+AC3_58	West Point Payback	The Tyranny of King Washington: Defeat Benedict Arnold.
+AC3_59	Frequent Flyer	The Tyranny of King Washington: Use Eagle Flight to travel 1 km.
+AC3_60	The New Tea Party	The Tyranny of King Washington: Reach 100% synchronization in Boston.
+AC3_61	Blindsided	The Tyranny of King Washington: Defeat Putnam.
+AC3_62	Aftershock	The Tyranny of King Washington: Kill 125 enemies using Bear Might.
+AC3_63	If I Can Make It There	The Tyranny of King Washington: Reach 100% synchronization in New York.
+AC3_64	First in the Hearts	The Tyranny of King Washington: Defeat George Washington.

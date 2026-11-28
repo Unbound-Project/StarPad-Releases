@@ -1,0 +1,37 @@
+# Just Dance 2015
+JD15_01	Welcome to Just Dance® 2015!	Finish your first song.
+JD15_02	Finding your feet	Get 3 stars on a song.
+JD15_03	Just Dance Warm-up	Get 3 stars on 5 different songs.
+JD15_04	NAILED it!	Get 5 stars on a song.
+JD15_05	Born to Perform	Get 5 stars on 5 different songs.
+JD15_06	Solid Gold Performance	Hit every Gold Move in a song (Mash-Ups excluded).
+JD15_07	You're GOLD, Gold!	Hit every Gold Move in 5 songs (Mash-Ups excluded).
+JD15_08	It's all Good!	Finish a song scoring only Good moves or better (Mash-Ups excluded).
+JD15_09	You've got a friend in me...	Finish 5 songs with 2 or more players dancing.
+JD15_10	Party Animal!	Finish 20 songs with 2 or more players dancing.
+JD15_11	Perfect Finish!	Score a Perfect on a song's last move (Mash-Ups excluded).
+JD15_12	The perfect combo	Score 10 Perfect moves in a row in any song.
+JD15_13	Got those moves like Jagger	Finish a song with at least 90% Perfect moves (Mash-Ups excluded).
+JD15_14	Dance Crew	Get 3 stars with all 4 players on a 4-dancer song.
+JD15_15	Funky Four!	Get 5 stars with all 4 players on a 4-dancer song.
+JD15_16	The Dynamic Duo	Get 5 stars on both dancers of a 2-dancer song.
+JD15_17	Out of this world!	Get 3 stars on every song (no Alternates or Mash-Ups).
+JD15_18	The ULTIMATE Just Dance fan	Get 5 stars on every song (no Alternates or Mash-Ups).
+JD15_19	Just starting out...	Finish a 3-dancer song with 3 or more players.
+JD15_29	Re-Re-Re-REMIX!	Dance a Community Remix (needs Ubisoft's online service).
+JD15_30	Bring on the wall!	Visit the JD Wall (needs Ubisoft's online service).
+JD15_31	Low Profiling	Look at a friend's Dancer Profile (needs Ubisoft's online service).
+JD15_32	Come at me!	Send a score challenge (needs Ubisoft's online service).
+JD15_33	Bring it on!	Send 10 score challenges (needs Ubisoft's online service).
+JD15_34	Take all comers	Send 100 score challenges (needs Ubisoft's online service).
+JD15_35	A New Challenger Appears	Beat a score challenge (needs Ubisoft's online service).
+JD15_36	Variety Act	Dance a 1-, 2-, 3- and 4-dancer song.
+JD15_37	First purchase!	Spend 10 Mojo.
+JD15_38	Loaded!	Spend 50 Mojo.
+JD15_39	Make it RAIN!	Spend 200 Mojo.
+JD15_40	I Want It ALL!	Unlock every Avatar and Mash-Up (DLC and Uplay ones not needed).
+JD15_41	All your dance are belong to us!	Get 5 stars on 'Holding Out for a Hero'.
+JD15_42	Forever alone	Dance a 2-dancer song on your own.
+JD15_43	The definition of 'Insanity'	Dance 'You Spin Me Round (Like a Record)' 3 times in a row.
+JD15_44	Gonna make you Sweat!	Play a Sweat playlist with calorie tracking turned on.
+JD15_45	Power Playlist	Play a 40-minute playlist.

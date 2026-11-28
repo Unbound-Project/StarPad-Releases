@@ -1,0 +1,47 @@
+# Skylanders Trap Team
+STT_01	Soda Saver	Complete Chapter 1.
+STT_02	Now YOU Know It All	Complete Chapter 2.
+STT_03	Chompy Champ	Complete Chapter 3.
+STT_04	Bird Buddy	Complete Chapter 4.
+STT_05	Master of Chefs	Complete Chapter 5.
+STT_06	Squid Seeker	Complete Chapter 6.
+STT_07	Swamp Survivor	Complete Chapter 7.
+STT_08	Dreamcatcher Catcher	Complete Chapter 8.
+STT_09	Lumber Liberator	Complete Chapter 9.
+STT_10	Aroma Avenger	Complete Chapter 10.
+STT_11	Krankcase Kapturer	Complete Chapter 11.
+STT_12	Clock Crusader	Complete Chapter 12.
+STT_13	Back From the Future	Complete Chapter 13.
+STT_14	Rocket Recoverer	Complete Chapter 14.
+STT_15	Squadron Star	Complete Chapter 15.
+STT_16	Desert Dominator	Complete Chapter 16.
+STT_17	Royal Flusher	Complete Chapter 17.
+STT_18	Kaos Komeuppance	Complete Chapter 18.
+STT_19	Statue Smasher	In Chapter 3, destroy 4 stone Chompy heads.
+STT_20	Preemptive Power	In Chapter 4, destroy a Dropship.
+STT_21	Cannon Completest	In Chapter 5, destroy 8 Troll Transports in the flying section.
+STT_22	Pipe Down	In Chapter 6, use the crane on Dredger's Yacht to destroy 4 stacks of pipes.
+STT_23	No Coins Left Behind	In Chapter 7, collect 20 coins while following Marsha through the mist.
+STT_24	Ball Sprawler	In Chapter 8, knock 12 Golden Balls off the waterfall in the Meditative Pool area.
+STT_25	Evilikin Eliminator	In Chapter 9, shoot 20 Evilikin Runners in the flying section.
+STT_26	No Goo For You!	In Chapter 10, reach Splash Station without taking damage from goo.
+STT_27	Ride the Rails	In Chapter 11, ride the train to the end of the line.
+STT_28	Da Pinchy Defacer	In Chapter 12, destroy 5 Da Pinchy statues.
+STT_29	Just to be Safe	In Chapter 13, take down every shield unit in the flying section.
+STT_30	Exhaust All Possibilities	In Chapter 14, finish the arena battle without being hit by rocket exhaust.
+STT_31	Look Ma, No Rockets!	In Chapter 15, shoot down 30 Air Pirates without using rockets.
+STT_32	Garden Gladiator	In Chapter 16, destroy 10 cacti.
+STT_33	Highwire Act	In Chapter 17, finish all the tile floor puzzles without falling.
+STT_34	Do a Barrel Roll	In Chapter 18, collect 9 coins while falling down the Machine Heart.
+STT_35	Savior of Skylands IV	Complete Story Mode on any difficulty.
+STT_36	Dream a Little Nightmare	Complete Story Mode on Nightmare.
+STT_37	Kaos Mode Master	Defeat 100 enemies in Kaos Mode.
+STT_38	Star Star	Earn 50 stars in Kaos Mode.
+STT_39	Arena Mogul	Unlock Brock's special arena.
+STT_40	Chairman of the Rumble Club	Complete every Arena level.
+STT_41	Not Out of Your Element	Unlock an Elemental area.
+STT_42	Hero Hunter	Capture 10 villains.
+STT_43	Skystones Scavenger	Collect 20 Skystones.
+STT_44	All the Way Up!	Level a Skylander up to level 20.
+STT_45	Wow, That's Tough!	Reach Portal Master Rank 5.
+STT_46	Road to Redemption	Complete a captured villain's quest.

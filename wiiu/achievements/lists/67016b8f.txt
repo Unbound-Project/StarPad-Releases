@@ -1,0 +1,47 @@
+# The Amazing Spider-Man 2
+ASM2_01	Human	Finish the game on Human difficulty.
+ASM2_02	Hero	Finish the game on Hero difficulty.
+ASM2_03	Super Hero	Finish the game on Super Hero difficulty.
+ASM2_04	Bookworm	Collect every Spider-Man comic book.
+ASM2_05	Lover	Find every part of Black Cat's journal.
+ASM2_06	Special Agent	Find every part of Menken's journal.
+ASM2_07	Investigator	Find every part of the Detective's journal.
+ASM2_08	I'm on a Roll!	Reach a 42-hit combo.
+ASM2_09	Stay Down!	Perform 15 Signature Moves.
+ASM2_10	Breaker	Destroy 20 pieces of body armor.
+ASM2_11	Know Your Enemies	Unlock every character bio.
+ASM2_12	Reporter	Complete every photo challenge.
+ASM2_13	All Tied Up	Defeat 50 enemies with Stealth Takedowns.
+ASM2_14	Hunter of Killers	Photograph every Cletus Kasady symbol.
+ASM2_15	Drop It!	Disarm 50 enemies.
+ASM2_16	Shocking!	Defeat Shocker.
+ASM2_17	The Hunter, Hunted	Defeat Kraven.
+ASM2_18	Lovers' Quarrel	Defeat Black Cat.
+ASM2_19	Is It Over?	Defeat Cletus Kasady.
+ASM2_20	You Are Under Arrest	Defeat Kingpin.
+ASM2_21	The Green Goblin	Defeat the Green Goblin.
+ASM2_22	Switch Off	Defeat Electro.
+ASM2_23	Now It Is Over	Defeat Carnage.
+ASM2_24	Fashionista	Unlock every suit.
+ASM2_25	Infiltration	Complete every hideout.
+ASM2_26	Luchador!	Complete every combat challenge.
+ASM2_27	Can't Hit Me	Pull off 30 multi-dodges.
+ASM2_28	Timing Is Everything	Land 100 critical hits.
+ASM2_29	Lightweight Champion	Defeat 100 enemies.
+ASM2_30	Middleweight Champion	Defeat 300 enemies.
+ASM2_31	Heavyweight Champion	Defeat 500 enemies.
+ASM2_32	Hero of the People	Save 50 civilians.
+ASM2_33	Ultimate Spider-Man	Bring every suit to its maximum level.
+ASM2_34	State of the Art	Unlock all the concept art.
+ASM2_35	True Hero	Raise your Heroism to the maximum.
+ASM2_36	Enforcer	Resolve 10 police deadlocks.
+ASM2_37	Fireman	Deal with 10 buildings on fire.
+ASM2_38	Guardian Angel	Complete 10 rescues.
+ASM2_39	Vigilante	Stop 10 petty crimes.
+ASM2_40	Fast-Tracker	Complete 5 races.
+ASM2_41	Master of the Web	Perform 50 Signature Moves.
+ASM2_42	Friendly Fire	Hurt Carnage with fire at least 3 times before defeating him.
+ASM2_43	Shotgun	Get the Seismic Blast ability.
+ASM2_44	Disintegrator	Get the Ionic Web ability.
+ASM2_45	Aerial Break	Destroy an armored enemy with a Web-Strike.
+ASM2_46	Sneaky	Complete a hideout without being spotted.

@@ -1,0 +1,29 @@
+# NES Remix 2
+NESR2_01	Super Mario Bros.: The Lost Levels Cleared	Clear all 7 stages of Super Mario Bros.: The Lost Levels.
+NESR2_02	Super Mario Bros.: The Lost Levels All Stars	Earn 3 stars (or a rainbow star) on all 7 stages of Super Mario Bros.: The Lost Levels.
+NESR2_03	Metroid Cleared	Clear all 12 stages of Metroid.
+NESR2_04	Metroid All Stars	Earn 3 stars (or a rainbow star) on all 12 stages of Metroid.
+NESR2_05	Kid Icarus Cleared	Clear all 8 stages of Kid Icarus.
+NESR2_06	Kid Icarus All Stars	Earn 3 stars (or a rainbow star) on all 8 stages of Kid Icarus.
+NESR2_07	Zelda II: The Adventure of Link Cleared	Clear all 10 stages of Zelda II: The Adventure of Link.
+NESR2_08	Zelda II: The Adventure of Link All Stars	Earn 3 stars (or a rainbow star) on all 10 stages of Zelda II: The Adventure of Link.
+NESR2_09	Punch-Out!! Featuring Mr. Dream Cleared	Clear all 7 stages of Punch-Out!! Featuring Mr. Dream.
+NESR2_10	Punch-Out!! Featuring Mr. Dream All Stars	Earn 3 stars (or a rainbow star) on all 7 stages of Punch-Out!! Featuring Mr. Dream.
+NESR2_11	Super Mario Bros. 3 Cleared	Clear all 16 stages of Super Mario Bros. 3.
+NESR2_12	Super Mario Bros. 3 All Stars	Earn 3 stars (or a rainbow star) on all 16 stages of Super Mario Bros. 3.
+NESR2_13	Dr. Mario Cleared	Clear all 6 stages of Dr. Mario.
+NESR2_14	Dr. Mario All Stars	Earn 3 stars (or a rainbow star) on all 6 stages of Dr. Mario.
+NESR2_15	NES Open Tournament Golf Cleared	Clear all 8 stages of NES Open Tournament Golf.
+NESR2_16	NES Open Tournament Golf All Stars	Earn 3 stars (or a rainbow star) on all 8 stages of NES Open Tournament Golf.
+NESR2_17	Super Mario Bros. 2 Cleared	Clear all 12 stages of Super Mario Bros. 2.
+NESR2_18	Super Mario Bros. 2 All Stars	Earn 3 stars (or a rainbow star) on all 12 stages of Super Mario Bros. 2.
+NESR2_19	Kirby's Adventure Cleared	Clear all 13 stages of Kirby's Adventure.
+NESR2_20	Kirby's Adventure All Stars	Earn 3 stars (or a rainbow star) on all 13 stages of Kirby's Adventure.
+NESR2_21	Wario's Woods Cleared	Clear all 8 stages of Wario's Woods.
+NESR2_22	Wario's Woods All Stars	Earn 3 stars (or a rainbow star) on all 8 stages of Wario's Woods.
+NESR2_23	Remix I Cleared	Clear all 20 stages of Remix I.
+NESR2_24	Remix I All Stars	Earn 3 stars (or a rainbow star) on all 20 stages of Remix I.
+NESR2_25	Remix II Cleared	Clear all 20 stages of Remix II.
+NESR2_26	Remix II All Stars	Earn 3 stars (or a rainbow star) on all 20 stages of Remix II.
+NESR2_27	Bonus Cleared	Clear all 22 Bonus stages.
+NESR2_28	Bonus All Stars	Earn 3 stars (or a rainbow star) on all 22 Bonus stages.

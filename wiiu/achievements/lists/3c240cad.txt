@@ -1,0 +1,57 @@
+# ONE PIECE Unlimited World Red
+OPW_01	Prologue Complete	Complete the prologue.
+OPW_02	Episode 1 Complete	Complete Episode 1 of the story.
+OPW_03	Episode 2 Complete	Complete Episode 2 of the story.
+OPW_04	Episode 3 Complete	Complete Episode 3 of the story.
+OPW_05	Episode 4 Complete	Complete Episode 4 of the story.
+OPW_06	Episode 5 Complete	Complete Episode 5 of the story.
+OPW_07	Episode 6 Complete	Complete Episode 6 of the story.
+OPW_08	Episode 7 Complete	Complete Episode 7 of the story.
+OPW_09	Episode 8 Complete	Complete Episode 8 of the story.
+OPW_10	Final Episode Complete	Complete the story's final episode.
+OPW_11	Good Timing	Pull off a timed action at the right moment.
+OPW_12	Made of Rubber	Use Luffy's Deflect 100 times.
+OPW_13	The Sword Master	Use Zoro's Cut Down 100 times.
+OPW_14	The Cat Burglar	Steal items or Beli 100 times with Nami's Steal skill.
+OPW_15	The King of Snipers	Hit enemies 200 times with Usopp in Sniper Mode.
+OPW_16	The Master Chef	Use Sanji's Cookstrike 50 times.
+OPW_17	Panacea Maker	Use Chopper's Create Remedy 50 times.
+OPW_18	The Archaeologist	Find 30 items with Robin's Read Tablet skill.
+OPW_19	The Shipwright	Place 50 cannons with Franky's Place Cannon skill.
+OPW_20	The Soul King	Use Brook's New World skill 50 times.
+OPW_21	Helpful Neighbor	Complete 60 quests.
+OPW_22	Speedster	Clear the "Beyond the Strongest" quest within 3 minutes.
+OPW_23	Speed Queen	Clear the "Strongest in the World" quest within 6 minutes.
+OPW_24	Speed King	Clear the "Proud Pirate Crew" quest within 6 minutes.
+OPW_25	I'll Take You All On!	Defeat 5,000 enemies in total.
+OPW_26	Miracle Comeback	Use your characters' special skills 100 times in total.
+OPW_27	Communicator	Finish a strong voice sequence.
+OPW_28	Chatterbox	Finish 300 strong voice sequences.
+OPW_29	Rambler	Travel 50,000 m in total.
+OPW_30	Insect-Catching Phenom	Catch 13 different kinds of insect.
+OPW_31	Fishing Master	Catch 14 different kinds of fish.
+OPW_32	Nature Lover	Collect every insect and every fish.
+OPW_33	Rogues Gallery	Fill the whole Character Gallery.
+OPW_34	Quote Keeper	Fill the whole Word Gallery.
+OPW_35	You Heard Me!!	Build one town expansion.
+OPW_36	Budding Development	Build 15 town expansions.
+OPW_37	Build Master	Build every town expansion.
+OPW_38	Yummmmmm	Eat 100 dishes at the restaurant.
+OPW_39	Self-Sufficient	Harvest the garden 30 times.
+OPW_40	Apothecary	Make 100 items at the pharmacy.
+OPW_41	Artisan	Make 100 items at the factory.
+OPW_42	Money Maker	Collect 50,000 Beli from the museum.
+OPW_43	Power of Words	Power up strong words 100 times.
+OPW_44	Mornin'!	Greet the townspeople 300 times.
+OPW_45	High Flyer	Use Gum Gum Rocket 500 times.
+OPW_46	Jackpot!	Finish 10 scratch cards.
+OPW_47	Fruits of Training	Raise any character to level 50.
+OPW_48	Latent Ability	Raise every character to level 40.
+OPW_49	Well-Off	Hold 100,000 Beli at once.
+OPW_50	Rookie No More	Hold 5,000 pirate points at once.
+OPW_51	Eagle Eye for Items	Smash 300 crates.
+OPW_52	Friends on My Side	Clear a quest with a second player.
+OPW_54	Declaration of War	Hit the World Government flag at Enies Lobby with Fire Bird Star.
+OPW_57	Height of Piracy	Complete the main story on Difficult.
+OPW_58	Champion	Complete the Battle Coliseum.
+OPW_59	Rivals	Clear every boss quest.

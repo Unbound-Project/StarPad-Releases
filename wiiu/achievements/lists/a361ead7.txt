@@ -1,0 +1,31 @@
+# Batman: Arkham Origins Blackgate
+BAG_00	The Collector	Find all detective cases and have all pickups and upgrades.
+BAG_01	Last Laugh	Defeat Joker.
+BAG_02	Cobblepot's Plot Was All For Naught	Defeat Penguin.
+BAG_03	Face Off	Defeat Black Mask.
+BAG_04	Cage Match	Defeat Bronze Tiger.
+BAG_05	Born on a Monday	Defeat Solomon Grundy.
+BAG_06	The Man Who Sometimes Misses	Defeat Deadshot.
+BAG_07	Domestic Disturbance	Catch Catwoman in Gotham City.
+BAG_08	Cat Scratch Fever	Defeat Catwoman.
+BAG_09	Bad Case of the Mondays	Defeat Grundy using the Shock Batarang and water.
+BAG_10	CSI: Blackgate	Complete your first detective case.
+BAG_11	Party Pooper	Defuse all Joker presents.
+BAG_12	Flew the Coop	Rescue all Penguin hostages.
+BAG_13	Circuit Breaker	Disarm all Black Mask junction boxes.
+BAG_14	Now You're Getting It	Get a 12 hit combo.
+BAG_15	In the Flow	Get a 25 hit combo.
+BAG_16	Unnecessary Roughness	Get a 50 hit combo.
+BAG_17	LEAGUE OF SHADOWS	Get a 100 hit combo.
+BAG_18	Fresh Beats	Beatdown 10 thugs.
+BAG_19	He's Sleeping	Perform 20 stealth takedowns.
+BAG_20	Breathless	Die from inhaling gas.
+BAG_21	Grave Digger	Unlock the Zombie Suit.
+BAG_22	World's Greatest Detective	Complete all detective cases.
+BAG_23	Oral Hygiene	Find and destroy all Joker teeth.
+BAG_24	Bird on a Wire	Find and destroy all Penguin bird cages.
+BAG_25	Unmasked	Find and destroy all of Black Mask's masks.
+BAG_26	World's Snazziest Dresser	Obtain all Batsuits attainable through gameplay.
+BAG_27	Armored Edition	Find all armor upgrades.
+BAG_28	2112	Find all RUSH upgrades.
+BAG_29	Talk to the Hand	Find all gauntlet upgrades.

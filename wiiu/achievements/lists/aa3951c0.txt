@@ -1,0 +1,38 @@
+# 007 Legends
+B007_01	Secret Agent	Finish every mission on Agent difficulty or harder.
+B007_02	007	Finish every mission on a Classic difficulty.
+B007_03	Goldfinger	Finish the Goldfinger mission.
+B007_04	O.H.M.S.S.	Finish the On Her Majesty's Secret Service mission.
+B007_05	Licence To Kill	Finish the Licence To Kill mission.
+B007_06	Die Another Day	Finish the Die Another Day mission.
+B007_07	Moonraker	Finish the Moonraker mission.
+B007_08	People Power	Collect 30% of the character bio intel in the campaign.
+B007_09	Making it Personal	Collect every piece of character bio intel in the campaign.
+B007_10	Web of Intrigue	Collect 30% of the organisation intel in the campaign.
+B007_11	Clandestine	Collect every piece of organisation intel in the campaign.
+B007_12	Happy Snapper	Photograph the crocodile in the campaign.
+B007_13	Scream if you want to go faster	Overload the gyroscopic training machine at the Space Port.
+B007_14	Vodka martini, plenty of ice...	Reach a 100% collection rating in Die Another Day.
+B007_15	I expect you to die	Reach a 100% collection rating in Goldfinger.
+B007_16	Never happened to the other guy	Reach a 100% collection rating in On Her Majesty's Secret Service.
+B007_17	You prepare for the unexpected	Reach a 100% collection rating in Licence To Kill.
+B007_18	Around the world one more time	Reach a 100% collection rating in Moonraker.
+B007_19	Boys with Toys	Buy every attachment for one weapon class in the campaign.
+B007_20	Very novel Q	Upgrade a gadget to its top level in the campaign.
+B007_21	Standards of Physical Perfection	Get all of the MI6 training modules in the campaign.
+B007_22	Everything or Nothing	Complete every trial of one mission.
+B007_23	Extended Operative	Complete eight Operative trials.
+B007_24	More Than an Agent	Complete six Agent trials.
+B007_25	Above and Beyond a 00	Complete three 007 trials.
+B007_26	Signature	Raise your P99 weapon proficiency to level three in the campaign.
+B007_27	With or Without Q	Reach Graves' plane without using any of the car's gadgets.
+B007_28	One small step for a man	Float in zero gravity.
+B007_29	Spend the money quickly Mr. Bond	Earn 10,000 XP in total in the campaign.
+B007_30	Distracting	Distract an enemy.
+B007_31	Positively shocking!	Take down two enemies with a single shock dart.
+B007_32	Master at Arms	Get a kill with every class of weapon.
+B007_33	Challenger	Earn at least one star in every Challenges mission.
+B007_34	All That Glitters	Earn three stars in any Challenges mission.
+B007_35	Shooting Star	Earn 30% of all the stars in Challenges.
+B007_36	Star Struck	Earn 60% of all the stars in Challenges.
+B007_37	Fascination with all things gold	Earn every star in Challenges.

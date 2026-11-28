@@ -1,0 +1,94 @@
+# Xenoblade Chronicles X
+XCX_005	Prologue in Progress (5/5)	Completed the Prologue.
+XCX_010	Chapter 1 in Progress (5/5)	Completed Chapter 1.
+XCX_014	Chapter 2 in Progress (4/4)	Completed Chapter 2.
+XCX_018	Chapter 3 in Progress (4/4)	Completed Chapter 3.
+XCX_022	Chapter 4 in Progress (4/4)	Completed Chapter 4.
+XCX_027	Chapter 5 in Progress (5/5)	Completed Chapter 5.
+XCX_031	Chapter 6 in Progress (4/4)	Completed Chapter 6.
+XCX_035	Chapter 7 in Progress (4/4)	Completed Chapter 7.
+XCX_038	Chapter 8 in Progress (3/3)	Completed Chapter 8.
+XCX_042	Chapter 9 in Progress (4/4)	Completed Chapter 9.
+XCX_045	Chapter 10 in Progress (3/3)	Completed Chapter 10.
+XCX_049	Chapter 11 in Progress (4/4)	Completed Chapter 11.
+XCX_054	Chapter 12 in Progress (5/5)	Completed Chapter 12.
+XCX_171	The Team Leader's Heart	Reached maximum affinity with Elma.
+XCX_172	The Genius Girl's Heart	Reached maximum affinity with Lin.
+XCX_173	The Jolly Xeno's Heart	Reached maximum affinity with L.
+XCX_174	The Hot Temper's Heart	Reached maximum affinity with Irina.
+XCX_175	The Farmboy's Heart	Reached maximum affinity with Gwin.
+XCX_176	The Tough Guy's Heart	Reached maximum affinity with Doug.
+XCX_177	The Secretary's Heart	Reached maximum affinity with Nagi.
+XCX_178	The Xeno Girl's Heart	Reached maximum affinity with Celica.
+XCX_179	The Killer Ostrich's Heart	Reached maximum affinity with Frye.
+XCX_180	The Quiet One's Heart	Reached maximum affinity with Phog.
+XCX_181	The Deadly One's Heart	Reached maximum affinity with the Murderess.
+XCX_182	The Kindly One's Heart	Reached maximum affinity with Hope.
+XCX_183	The Rookie's Heart	Reached maximum affinity with Mia.
+XCX_492	Expert Drifter	Reached the maximum Drifter rank.
+XCX_493	Expert Striker	Reached the maximum Striker rank.
+XCX_494	Expert Samurai Gunner	Reached the maximum Samurai Gunner rank.
+XCX_495	Expert Duelist	Reached the maximum Duelist rank.
+XCX_496	Expert Shield Trooper	Reached the maximum Shield Trooper rank.
+XCX_497	Expert Bastion Warrior	Reached the maximum Bastion Warrior rank.
+XCX_498	Expert Commando	Reached the maximum Commando rank.
+XCX_499	Expert Winged Viper	Reached the maximum Winged Viper rank.
+XCX_500	Expert Full Metal Jaguar	Reached the maximum Full Metal Jaguar rank.
+XCX_501	Expert Partisan Eagle	Reached the maximum Partisan Eagle rank.
+XCX_502	Expert Astral Crusader	Reached the maximum Astral Crusader rank.
+XCX_503	Expert Enforcer	Reached the maximum Enforcer rank.
+XCX_504	Expert Psycorruptor	Reached the maximum Psycorruptor rank.
+XCX_505	Expert Mastermind	Reached the maximum Mastermind rank.
+XCX_506	Expert Blast Fencer	Reached the maximum Blast Fencer rank.
+XCX_507	Expert Galactic Knight	Reached the maximum Galactic Knight rank.
+XCX_377	Mira Revealed	Surveyed all of planet Mira.
+XCX_326	Primordia: Survey Complete	Surveyed all of Primordia.
+XCX_331	Noctilum: Survey Complete	Surveyed all of Noctilum.
+XCX_336	Oblivia: Survey Complete	Surveyed all of Oblivia.
+XCX_341	Sylvalum: Survey Complete	Surveyed all of Sylvalum.
+XCX_346	Cauldros: Survey Complete	Surveyed all of Cauldros.
+XCX_405	Data Probe Install Complete	Installed 104 data probes.
+XCX_408	FrontierNav Expert	Linked eight adjacent data probes in a chain.
+XCX_273	Expert Pioneer	Discovered 100 areas.
+XCX_279	Expert Explorer	Discovered 30 unexplored territories or scenic viewpoints.
+XCX_276	Expert Traveler	Discovered 70 landmarks.
+XCX_399	All Skills Complete	Maximized all field skills.
+XCX_395	Treasure King	Opened 500 field treasures.
+XCX_391	The Seeker	Completed the Collectopedia!
+XCX_381	Expert Collector	Obtained 2,000 collectibles.
+XCX_189	All Info Completed!	Gathered 1,000 pieces of info.
+XCX_266	The Geek	Obtained all holofigures.
+XCX_263	DIY Master	Customized the barracks 100 times.
+XCX_269	So Many Figures	Displayed 5 holofigures in the barracks.
+XCX_473	Lord of the Crushers	Destroyed enemy appendages 2,000 times.
+XCX_461	Revenge!	Killed a golden-crown tyrant.
+XCX_509	One and Done	Won a battle with single-digit HP remaining.
+XCX_510	Lucky Sevens	Won a battle with 777 HP remaining.
+XCX_488	Class Skills Master	Learned 16 class skills.
+XCX_491	Arts Master	Learned new Arts 32 times (Arts learned together count as one).
+XCX_518	Soul Voice King	Used Soul Voices successfully 1,000 times.
+XCX_485	BLADE Captain	Reached character level 60.
+XCX_440	BLADE Superstar	Reached BLADE level 10.
+XCX_426	Skell Pilot	Boarded a Skell for the first time.
+XCX_425	Skell Nut	Purchased 30 Skells.
+XCX_420	Diving Freak	Fell into pits 100 times.
+XCX_059	The Jack-of-All-Trades	Completed 100 basic, normal, or affinity missions.
+XCX_068	The Rough Road	Completed 300 basic missions.
+XCX_789	BLADE Mission Master	Completed 5 BLADE missions.
+XCX_073	Affinity Bursting	Completed 40 affinity missions.
+XCX_170	Reliable Partner	Reached maximum affinity with any character.
+XCX_252	Affinity Chart President	Surpassed 300 characters on the Affinity Chart.
+XCX_257	Relationship Master	Revealed 300 relationships between characters on the Affinity Chart.
+XCX_430	Billionaire	Accumulated 10,000,000 credits.
+XCX_433	Absurd Spender	Spent 5,000,000 credits.
+XCX_414	Miranium King	Mined 1,000,000 miranium.
+XCX_411	Virtual Tourism King	Earned 3,000,000 FrontierNav revenue.
+XCX_436	Slot Machine	Added 777 augment slots.
+XCX_226	Sakuraba CEO	Increased Sakuraba Industries to Level 5.
+XCX_229	Grenada CEO	Increased Grenada Galactic to Level 5.
+XCX_232	C&C CEO	Increased Candid & Credible to Level 5.
+XCX_235	Meredith CEO	Increased Meredith & Co. to Level 5.
+XCX_238	Six Stars CEO	Increased Six Stars to Level 5.
+XCX_241	Orphean Tech CEO	Increased Orphean Technologies to Level 5.
+XCX_244	Nopon CG CEO	Increased the Nopon Commerce Guild to Level 5.
+XCX_247	Factory 1.21 CEO	Increased Factory 1.21 to Level 5.

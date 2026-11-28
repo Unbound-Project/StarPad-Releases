@@ -1,0 +1,45 @@
+# Monster Hunter 3 Ultimate
+MH3U_01	Chief's Garb	Clear every Low Rank village quest (1 to 5 stars).
+MH3U_02	Chief's Pipe	Clear every High Rank village quest (6 to 9 stars).
+MH3U_03	Aisha's Pendant	Clear the final village Urgent Quest against Alatreon.
+MH3U_04	Copper Medal	Clear every 1 and 2 star quest in Port Tanzia.
+MH3U_05	Silver Medal	Clear every 3 to 5 star quest in Port Tanzia.
+MH3U_06	Gold Medal	Clear every 6 to 8 star (G Rank) quest in Port Tanzia.
+MH3U_07	Champion's Badge	Clear every Arena quest with at least one weapon.
+MH3U_08	Arena Trophy	Earn an A or S time on every Arena quest with at least one weapon.
+MH3U_09	Mark of Strength	Clear every Advanced quest in Port Tanzia.
+MH3U_10	Mark of Skill	Clear every Endurance quest.
+MH3U_11	Master Hunter's Crest	Clear every village and port quest in the game.
+MH3U_12	Tidal Necklace	Hunt a Lagiacrus.
+MH3U_13	Hunter's Mark	Clear the Dire Miralis Urgent Quest, then speak to the Guildmaster.
+MH3U_14	Gem of the Depths	Slay a Ceadeus.
+MH3U_15	Platinum Blade	Hunt an Ivory Lagiacrus.
+MH3U_16	Golden Mirror	Slay a Goldbeard Ceadeus.
+MH3U_17	Jhen Crystal	Slay a Jhen Mohran.
+MH3U_18	Hallowed Shard	Slay a Hallowed Jhen Mohran.
+MH3U_19	Obsidian Brooch	Hunt a Brachydios.
+MH3U_20	Miralis Ring	Slay a Dire Miralis.
+MH3U_21	Alatreon's Ring	Slay an Alatreon.
+MH3U_22	Lucent Haori	Hunt a Lucent Nargacuga.
+MH3U_23	Malnourished Blood	Hunt a Savage Deviljho.
+MH3U_24	Abyssal Necklace	Slay an Abyssal Lagiacrus.
+MH3U_25	Old Childhood Mask	Collect every mask and dance for Cha-Cha and Kayamba.
+MH3U_26	Lackey Testimonial	Raise Cha-Cha to level 50.
+MH3U_27	Minion Certificate	Raise Kayamba to level 50.
+MH3U_28	Chum Charm	Raise Cha-Cha and Kayamba's Chum-Chum level to 5.
+MH3U_29	Scroll of the Sage	Fill every page of the Combo Book.
+MH3U_30	Bionomical Report	Capture every monster that can be captured.
+MH3U_31	Charmsman's Charm	Find 100 charms.
+MH3U_32	Hunter's Progress	Clear 20 quests in every area, plus 20 across the Tainted Sea, Sacred Land and Tower.
+MH3U_33	Farm Certificate	Upgrade every part of the Farm to level 3.
+MH3U_34	Argosy License	Trade for every rare Argosy commodity at least once.
+MH3U_35	Vow of Brotherhood	Upgrade every ship of the Hunting Fleet to level 3.
+MH3U_36	Artisan's Hammer	Own 10 fully upgraded weapons of every type and 5 G Rank pieces of every armour part.
+MH3U_37	Decorative Shield	Collect 20 different furnishings for your house.
+MH3U_38	Chef's Cauldron	Upgrade every food ingredient to level 3.
+MH3U_39	Atlantis Crabstone	Earn 1,000,000 Resource Points for Moga Village.
+MH3U_40	Guild Bouquet	Earn 1,000,000 Hunter Rank Points.
+MH3U_41	Poogie Ball	Collect every Poogie costume.
+MH3U_42	Large Crown	Hunt a largest-size (silver crown) monster of every kind.
+MH3U_43	King's Crown	Hunt a largest-size (gold crown) monster of every kind.
+MH3U_44	Miniature Crown	Hunt a smallest-size (gold crown) monster of every kind.

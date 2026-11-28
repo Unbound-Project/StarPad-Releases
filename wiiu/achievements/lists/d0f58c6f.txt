@@ -1,0 +1,42 @@
+# Sniper Elite V2
+SEV2_01	Front and Center	Land a scoped headshot from over 150 m.
+SEV2_02	Mousetrap Fuse	Kill an enemy rushing your position with a trip mine.
+SEV2_03	Ear Plugs	Snipe an enemy while a loud noise covers your shot.
+SEV2_04	Fuel Tank	Destroy a tank by shooting its fuel supply.
+SEV2_05	Silent but deadly	Kill 25 enemies covertly before they know you're there.
+SEV2_06	Deadeye	Snipe an enemy through the eye.
+SEV2_07	Go the Distance	Snipe kills that add up to a marathon's distance.
+SEV2_08	Iron Lung	Hold your breath for half an hour in total.
+SEV2_09	Potato Masher	Kill 100 enemies with explosives.
+SEV2_10	World Record	Make 506 sniper kills in total.
+SEV2_11	Gung Ho	Snipe 100 moving targets.
+SEV2_12	Head Honcho	Snipe 100 headshots.
+SEV2_13	Jungle Juice	Find and shoot every hidden bottle in the game.
+SEV2_14	Gold Rush	Find and recover every stolen gold bar.
+SEV2_15	Pass the Buck	Land a sniped headshot off a ricochet.
+SEV2_16	Double Dose	Snipe 2 enemies with one bullet.
+SEV2_17	Cooking Off	From 100 m, shoot a grenade on an enemy's belt.
+SEV2_18	Make Every Bullet Count	Finish a level using only rifles, without missing a shot.
+SEV2_19	Hide and Hope	Finish a level without being shot once.
+SEV2_20	Trainee Sniper	Escape the German assault.
+SEV2_21	Novice Sniper	Stop the convoy.
+SEV2_22	Apprentice Sniper	Destroy the V2 facility and get away.
+SEV2_23	Journeyman Sniper	Hold back the Russian advance.
+SEV2_24	Skilled Sniper	Stop the execution.
+SEV2_25	Pro Sniper	Get the intel from the church and escape alive.
+SEV2_26	Expert Sniper	Take out Müller.
+SEV2_27	Master Sniper	Uncover Wolff's plan.
+SEV2_28	Veteran Sniper	Find the V2 launch site.
+SEV2_29	Feared Sniper	Destroy the V2 rocket.
+SEV2_30	Legendary Sniper	Stop Wolff from escaping.
+SEV2_31	Sniper Elite	Finish every mission on the highest difficulty.
+SEV2_32	Get Off the ground	Kill everyone in the convoy except Kreidl, all from ground level.
+SEV2_33	High and Mighty	Wipe out the elite Russian sniper team from the rooftops.
+SEV2_34	Fish Tank	Blow up the bridge to drop the tank into the river.
+SEV2_35	Kilroy was Here	Reach the winch room through the tower without being spotted.
+SEV2_36	Target Spotted!	As the spotter in Overwatch, tag 50 enemies.
+SEV2_37	Target Eliminated!	As the sniper in Overwatch, snipe 50 enemies your partner tagged.
+SEV2_38	Bedpan Commando	Revive your co-op partner 10 times.
+SEV2_39	Bomb Happy	Survive 10 games of Bombing Run.
+SEV2_40	Detonator	Shoot explosives 50 times in total.
+SEV2_41	Can Do!	Finish every co-op Overwatch mission.

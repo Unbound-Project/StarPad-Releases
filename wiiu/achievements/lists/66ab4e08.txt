@@ -1,0 +1,51 @@
+# Call of Duty: Ghosts
+LEVEL_1	Ghost Stories	Escape. (Complete "Ghost Stories" on any difficulty.)
+LEVEL_1A	Spatial Awareness	Kill your first enemy in the Call of Duty® Ghosts campaign.
+LEVEL_2	Brave New World	Rendez-vous in Fort Santa Monica. (Complete "Brave New World" on any difficulty.)
+LEVEL_2A	Liberty Wall	Take down both attack helicopters.
+LEVEL_3	No Man's Land	Make it to San Diego. (Complete "No Man's Land" on any difficulty.)
+LEVEL_3A	Blimey O'Riley	Pounce on 10 enemies whilst controlling Riley
+LEVEL_4	Struck Down	Find Ajax. (Complete "Struck Down" on any difficulty.)
+LEVEL_4A	Waste not	Every shot with the remote sniper hits a person or vehicle.
+LEVEL_5	Homecoming	Defend LA. (Complete "Homecoming" on any difficulty.)
+LEVEL_5A	Go Ugly Early	A-10 strafe 50 enemies
+LEVEL_6	Legends Never Die	Hunt down Almagro. (Complete "Legends Never Die" on any difficulty.)
+LEVEL_6A	It Came from Below!	Kill 6 enemies with the knife while underwater in "Legends Never Die".
+LEVEL_7	Federation Day	Gather intel on Rorke. (Complete "Federation Day" on any difficulty.)
+LEVEL_7A	Sleeping Beauty	Kill the sleeping guy in face down rappel section
+LEVEL_7B	Carbon Faceprint	Catch Photocopier with your face
+LEVEL_8	Birds of Prey	Capture Rorke (Complete "Birds of Prey" on any difficulty.)
+LEVEL_8A	Burn Baby Burn	Destroy 80 Fuel containers.
+LEVEL_9	The Hunted	Make it out alive (Complete "The Hunted" on any difficulty.)
+LEVEL_9A	Jungle Ghosts	Finish the mission without breaking stealth.
+LEVEL_10	Clockwork	Hack the system (Complete "Clockwork" on any difficulty.)
+LEVEL_10A	Deep Freeze	Drop 8 vehicles into ice holes.
+LEVEL_11	Atlas Falls	Distract the Federation Fleet. (Complete "Atlas Falls" on any difficulty.)
+LEVEL_11A	Grindin'	Completing the console section on first attempt.
+LEVEL_11B	Piece of cake	Storm the common room and kill everyone without taking damage on veteran.
+LEVEL_12	Into The Deep	Destroy the enemy ship (Complete "Into The Deep" on any difficulty.)
+LEVEL_12A	David & Goliath	Take down the LCS on the first go.
+LEVEL_13	End of the Line	Storm the factory (Complete "End of the Line" on any difficulty.)
+LEVEL_13A	Cog in the machine	Kill 5 enemies without being detected before infiltrating Black Zone.
+LEVEL_14	Sin City	Plan your next move (Complete "Sin City" on any difficulty.)
+LEVEL_14A	Jack-pot	Destroy 21 slot machines.
+LEVEL_15	All or Nothing	Gather the troops (Complete "All or Nothing" on any difficulty.)
+LEVEL_15A	End of your rope	Cut a grappling hook rope with enemy on it.
+LEVEL_16	Severed Ties	Destroy the Federation's satellite array (Complete "Severed Ties" on any difficulty.)
+LEVEL_16A	Fly-by-wire	Take out helicopters with remote missile 3/3.
+LEVEL_17	LOKI	Commandeer the enemy space station. (Complete "Loki" on any difficulty.)
+LEVEL_17A	They look like ants	Destroy all enemy ground targets and kill no allies with the rods.
+LEVEL_18	The Ghost Killer	Confront Rorke (Complete "The Ghost Killer" on any difficulty.)
+LEVEL_18A	Tickets please	Shoot the grapple guys off the side of the train.
+EXT_1	Audiophile	Collect all 18 Rorke files.
+ESCAPE_ALL_PLAYERS	No Man Left	Escape with all four players in Regular or Hardcore difficulty.
+ESCAPE_IN_TIME	Sprinter	Reach the exfil chopper with 1:30 remaining on the clock in Regular or Hardcore difficulty.
+ESCAPE_1ST_TIME	Made it Out Alive	Escape 1st time in Regular or Hardcore difficulty.
+ESCAPE_ALL_CHALLENGE	Completionist	Complete all Extinction challenges and escape in Regular or Hardcore difficulty.
+REACH_CABIN	Cabin Fever	Make it to the cabin in Regular or Hardcore difficulty.
+REACH_CITY	City Dweller	Made it to the city in Regular or Hardcore difficulty.
+KILL_WITH_TRAP	Any Means necessary	Get 50 kills with the electric fence and fire traps in one game in Regular or Hardcore difficulty.
+SCAVENGE_ITEM	Trash Picker	Scavenge 40 items in a single game in Regular or Hardcore difficulty.
+ESCAPE_WITH_NERF_ON	Throttled Escape	Escape using a relic in Regular or Hardcore difficulty.
+EXTRA1	Safeguard	Complete round 20 in safeguard.
+EXTRA2	You've earned it	Earn the mask. Finish the campaign on Veteran.

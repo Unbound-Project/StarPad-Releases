@@ -1,0 +1,13 @@
+# Just Dance Kids 2014
+JDK14_01	A Star is Born	Dance to a song in Just Dance mode.
+JDK14_02	It Takes Two	Dance to Team High Score with 2 or more players.
+JDK14_03	Raccoon Power	Get 4 stars in Just Dance mode on three songs with a raccoon in the video.
+JDK14_04	Fantastic Fifty	Dance 50 times in Just Dance mode.
+JDK14_05	Teaming Up	Dance to Team High Score 50 times with 2 or more players.
+JDK14_06	Stay Frosty	Dance to Freeze & Shake 50 times.
+JDK14_07	1000-Note Club	Collect 1,000 music notes in Team High Score.
+JDK14_08	Superstar	Get 4 stars on every song in Just Dance mode.
+JDK14_09	Follow My Lead	Pick a Style for another player to dance with the Wii U GamePad.
+JDK14_10	Switch Your Style Up	Pick every Style for other players to dance with the Wii U GamePad.
+JDK14_11	You Got Style	Receive 1,000 Style Points in total from a player on the Wii U GamePad.
+JDK14_12	Style for Miles	Receive 20,000 Style Points in total from a player on the Wii U GamePad.

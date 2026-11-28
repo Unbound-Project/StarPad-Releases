@@ -1,0 +1,35 @@
+# Just Dance 2019
+JD19_01	Welcome to Just Dance® 2019!	Finish your first song.
+JD19_02	Finding your feet	Get 3 stars on a song.
+JD19_03	Just Dance Warm-up	Get 3 stars on 5 different songs.
+JD19_04	NAILED it!	Get 5 stars on a song.
+JD19_05	Born to Perform	Get 5 stars on 10 different songs.
+JD19_06	Solid Gold Performance	Hit every Gold Move in a song.
+JD19_07	You're Gold. GOLD!	Hit every Gold Move in 5 songs.
+JD19_08	It's all Good!	Finish a song scoring only Good moves or better.
+JD19_09	You've got a friend in me....	Finish 5 songs with 2 or more players dancing.
+JD19_10	Perfect Finish!	Score a Perfect on a song's last move.
+JD19_11	Chain Reaction	Score 20 Super moves or better in a row in any song.
+JD19_12	The perfect combo	Score 10 Perfect moves in a row in any song.
+JD19_13	Out of this world!	Get 3 stars on every song (no Alternates or Kids songs).
+JD19_14	The ULTIMATE Just Dance fan	Get 5 stars on every song (no Alternates or Kids songs).
+JD19_15	You survived!	Dance a song on Extreme difficulty to the end.
+JD19_16	This song has been stuck in my head…	Dance the same song 30 times.
+JD19_17	A long road ahead	Reach level 5.
+JD19_18	What? Already???	Reach level 100.
+JD19_19	Also known as…	Change one Dancer Card's title 20 times.
+JD19_20	Variety Act	Dance a solo, a duet, a trio and a 4-dancer song.
+JD19_21	Ka-ching!	Spend 1,000 Mojo in the gift machine.
+JD19_22	We spared no expense…	Spend 10,000 Mojo in the gift machine.
+JD19_23	Gotta get 'em all	Win every gift machine reward.
+JD19_24	Child's Play	Earn rainbow stars 10 times in Kids mode.
+JD19_25	Bye bye, cheeseburger!	Burn 302 kcal in one Sweat session.
+JD19_29	Ready to roll!	Unlock the Challenges in Just Dance mode.
+JD19_30	Risin' up to the Challenge	Complete 5 Challenges.
+JD19_31	In the Major League	Complete 50 Challenges.
+JD19_32	The Comeback	Complete at least one Challenge a day for 7 days.
+JD19_33	That's a start!	Reach the Superstar rank on a song.
+JD19_34	I woke up like this	Reach the Megastar rank on a song.
+JD19_35	Dance Master	Reach the Superstar rank on every song (no Alternates).
+JD19_36	Dance Legend	Reach the Megastar rank on every song (no Alternates).
+JD19_37	Harder than hard	Unlock every Extreme version.

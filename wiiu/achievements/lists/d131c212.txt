@@ -1,0 +1,43 @@
+# Injustice: Gods Among Us
+INJ_01	Top Rung	Complete Classic Battle with every character.
+INJ_02	Rise to the Top	Complete Classic Battle with any character.
+INJ_03	Ultimate Battler	Complete Battle Mode.
+INJ_04	Throwdown!	Do 8 throws and win a multiplayer match.
+INJ_05	Groundbreaking	Use every interactable and win a multiplayer match.
+INJ_06	Go Sit in the Corner	Win a multiplayer match by time-out.
+INJ_07	I Conquered All	Beat every S.T.A.R. Lab mission (not counting DLC).
+INJ_08	Mini-Master	Win every Story Mode minigame.
+INJ_09	Statistical Advantage	Look at your Hero Card.
+INJ_10	Sidekick	Reach level 10.
+INJ_11	The Hero We Deserve	Reach level 100.
+INJ_12	Almost There	Complete 50% of Story Mode.
+INJ_13	Justice for All	Complete 100% of Story Mode.
+INJ_22	Buddy System	Enter Online Practice with someone from your friends list.
+INJ_23	Practice Makes Perfect	Enter Practice mode.
+INJ_24	Learning is Fun	Complete the Tutorial.
+INJ_25	It Has Begun	Complete a S.T.A.R. Lab mission.
+INJ_26	Overachiever	Get 3 stars on a S.T.A.R. Lab mission.
+INJ_27	All Star	Earn 100 stars in S.T.A.R. Lab mode.
+INJ_28	World's Finest	Get 3 stars on every S.T.A.R. Lab mission.
+INJ_29	Heavy Hitter	Land a 10-hit combo with every character.
+INJ_30	Unstoppable Force	Win a Clash with any character.
+INJ_31	Wrecking Ball	Knock an opponent through a transition.
+INJ_32	Around The World	Knock an opponent through every transition in every stage.
+INJ_33	FINISHED	Win a match with any character's super move.
+INJ_34	Superhuman!	Perform every character's super move.
+INJ_35	Metahuman	Perform every special move of every character.
+INJ_36	Feel the Burn!	Perform every Meter Burn special move of every character.
+INJ_37	True Marksman	Win a match as Green Arrow using only arrows.
+INJ_38	The Caped Crusader	Win as Batman using every special move and his super move.
+INJ_39	Around and Around We Go	Use every stage interaction once.
+INJ_40	Arkham City Lockdown	Defeat every villain as Batman.
+INJ_41	Only a Real Master	Win from 10% health or less.
+INJ_42	Perfect Aim	Win as Deathstroke without missing a shot (at least 12 shots).
+INJ_43	Tourist	Send an opponent through all three Metropolis transitions in one fight.
+INJ_44	Cosplay	Unlock a costume in the Archives.
+INJ_45	Gonna Need More Closet Space	Unlock every costume in the Archives.
+INJ_46	Hoarder	Unlock everything in the Archives.
+INJ_47	I Can Back it Up	Equip a new background image.
+INJ_48	Iconic Representation	Equip a new icon.
+INJ_49	Looking Good!	Equip a new character portrait.
+INJ_50	Bull in a China Shop	Cause maximum damage in every arena (not in Practice mode).

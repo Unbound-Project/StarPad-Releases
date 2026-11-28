@@ -1,0 +1,51 @@
+# Wii Sports Club
+WSC_00	Gobble Gobble	Bowling: Get three strikes in a row to get a turkey.
+WSC_01	Split-Frame Spare	Bowling: Pick up a spare after getting a split on your first throw. A split is when you knock down the 1 pin, leaving the remaining pins with an opening, or split, between them.
+WSC_02	No Pin Standing	Bowling: Get a strike or spare in every frame!
+WSC_03	Perfect Game	Bowling: Get a strike with every throw.
+WSC_04	Pro Bowler	Bowling: Score 200 points or more in a 10-Pin Game.
+WSC_05	Standstill Shooter	Bowling: Score 180 or more in a 10-Pin Game.
+WSC_06	100-Pin Strike	Bowling: Knock down all the pins with one ball during a 100-Pin Game.
+WSC_07	The Secret Strike	Bowling: Rumours tell of a special technique for scoring a secret, unique kind of strike in a 100-pin game.
+WSC_08	The Bare Minimum	Bowling: Knock down at least one pin in every frame during a game of Spin Control.
+WSC_09	Hitting the Wall	Bowling: Score 150 points or more by knocking down pins while clipping the barriers on the lane in each frame of Spin Control.
+WSC_10	Smash Point	Tennis: Score a point with a smash shot to earn this stamp!
+WSC_11	Forehand Master	Tennis: Win a match using only forehand shots to earn this stamp.
+WSC_12	Back-and-Forth Battler	Tennis: Will you win? Will you lose?! Experience a seesaw game where the score returns to deuce ten or more times to earn this stamp.
+WSC_13	30-Shot Rally	Tennis: Keep a rally going for 30 or more shots to get this stamp! If you can keep a rally going that long, you and your opponent must be perfectly matched!
+WSC_14	Tennis Pro	Tennis: Demolish your opponent without giving up a single point to them.
+WSC_15	Smash Return	Tennis: Return your opponent's smash shot to earn this stamp!
+WSC_16	Run Them Ragged	Tennis: To earn this stamp, make the opposition run 3,000 metres or more during a match!
+WSC_17	Smash Shot Slammer	Tennis: Pull off ten or more smashes during a single match to earn this stamp!
+WSC_18	Beat the Best	Tennis: Have you got what it takes to defeat Wii Sports Club's reigning tennis champions?
+WSC_19	Rattlesnake Reflexes	Tennis: Only those fast enough to return a smash shot while playing at the net will earn this stamp.
+WSC_20	Under Par	Golf: Finish any course under par to get this stamp.
+WSC_21	Chip It In	Golf: A "chip in" is when a ball hit from outside the green goes directly into the hole. No need to even take out your putter!
+WSC_22	Fairway to Go!	Golf: To add this stamp to your collection, get the ball in every hole of any course without straying from the fairway (the striped lawn areas of the course).
+WSC_23	Long-Range Putter	Golf: Sink a putt from 25 or more metres away, on any hole on any course.
+WSC_24	King of Clubs	Golf: Get your hands on this stamp by finishing a course nine or more under par.
+WSC_25	Ace of Clubs	Golf: Finish a course 18 or more under par to earn this stamp.
+WSC_26	The Albatross!	Golf: Get an albatross on any hole.
+WSC_27	Flag It Down	Golf: It's possible to stop the ball almost dead by hitting the flag at the top of the pole. Done correctly, this cheeky little manoeuvre will drop the ball right next to the hole!
+WSC_28	Hole-in-One	Golf: A hole-in-one is when the ball goes straight into the hole on the first stroke.
+WSC_29	The Secret Shot	Golf: There is a special place somewhere on one of the holes in Wii Sports Club. Land your ball there to get this stamp!
+WSC_30	Home Run	Baseball: Hit a home run to earn this stamp. You just have to hit the ball so far that you can make it all the way back to home plate in one play.
+WSC_31	Pitch Perfect	Baseball: Earn this stamp by getting three strikes with three consecutive pitches.
+WSC_32	Three and Out	Baseball: Retire the other side within three pitches. To do so, you'll have to get three consecutive batters out on the first pitch.
+WSC_33	Safe Hands	Baseball: Catch at least ten fly balls without missing a single one!
+WSC_34	The Hat Trick	Baseball: Strike out three batters in a row during a single inning.
+WSC_35	Victory Lap	Baseball: All nine batters must take their turn at bat and the first batter must return to the plate in order for you to earn this stamp.
+WSC_36	Shutout Game	Baseball: "Shut out" the other team by winning the game while preventing them from scoring any points. It's OK if they have some runners, just don't let any of them make it to home plate!
+WSC_37	Hit for the Cycle	Baseball: Hit a single, a double, a triple and a home run in a single game. It might sound straightforward, but it's pretty tricky - especially nailing the triple.
+WSC_38	Centurion	Baseball: Get a total of 100 home runs. There's no shortcut you can take here - you've just got to get hitting those dingers!
+WSC_39	Giant Slayer	Baseball: Stories tell of an all-powerful team led by a legendary ace pitcher. The hopes and dreams of many a promising young slugger have been crushed by this unstoppable baseball behemoth!
+WSC_40	Lightning Round	Boxing: Beat your opponent with a KO before the end of the first round!
+WSC_41	Comeback Kid	Boxing: Get knocked down twice or more without knocking down your opponent, then go on to win the match!
+WSC_42	Upper Deck	Boxing: KO your opponent with an uppercut. It's as simple as that!
+WSC_43	Totally Hooked	Boxing: Land at least ten high-power hooks in one match.
+WSC_44	Counter Puncher	Boxing: Knock your opponent down with a counter. To perform a counter, dodge your opponent's blow and strike back immediately.
+WSC_45	Closely Guarded	Boxing: Block 20 of your opponent's punches in a single match.
+WSC_46	Dazed and Contused	Boxing: When your opponent is seeing stars, seize your chance and punch them while they're reeling.
+WSC_47	On the Ropes	Boxing: If you're on the receiving end of a few too many punches, stars will appear around your head as you go into a daze.
+WSC_48	A Straight Fight	Boxing: Beat your opponent with a KO using only straight punches.
+WSC_49	Take the Title	Boxing: Beat the champion to achieve everlasting fame, eternal glory, and this cool stamp.

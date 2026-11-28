@@ -1,0 +1,56 @@
+# Donkey Kong Country: Tropical Freeze
+DKCTF_31	Defeated Pompy	You defeated Pompy! You served that showy sea lion a slice of humble pie!
+DKCTF_32	Defeated Ba-Boom	You defeated Ba-Boom! Numbers? Ha, nothing a Kong can't beat!
+DKCTF_33	Defeated Skowl	You defeated Skowl! It takes more than that to spook a Kong!
+DKCTF_34	Defeated Fugu	You defeated Fugu! Little fishy ain't so scary now!
+DKCTF_35	Defeated Bashmaster	You defeated Bashmaster! Guess he wasn't so unbreakable!
+DKCTF_36	Defeated Lord Fredrik	You defeated Lord Fredrik! Booted that frosty fool off your island!
+DKCTF_09	Max hits: Bosses	You hit every boss to the max! Flying fists of fury!
+DKCTF_10	Max hits: Barrels	You hit every Slot Machine Barrel to the max! Racking up the numbers!
+DKCTF_49	First secret path	You opened a secret path! Keep your eyes open!
+DKCTF_01	All bonus stages	You beat all the bonus stage types! This Kong's got skills!
+DKCTF_50	Bright Savannah revealed	You can now explore Bright Savannah! Take plenty of sunscreen!
+DKCTF_51	Autumn Heights revealed	You can now explore Autumn Heights! Watch your step!
+DKCTF_52	Sea Breeze Cove revealed	You can now explore Sea Breeze Cove! Go for a swim!
+DKCTF_53	Juicy Jungle revealed	You can now explore Juicy Jungle! Ahh, refreshing!
+DKCTF_54	Donkey Kong Island revealed	You can now explore Donkey Kong Island! Home again!
+DKCTF_55	Every island revealed	You've revealed every island! Explore that secret in the sky!
+DKCTF_27	Every level complete	You've completed every level in the game! Long traveled, but so worth it!
+DKCTF_28	All KONG letters collected	You've found all the KONG letters in the game! Skill jumps are no match for a well-timed Kong!
+DKCTF_29	All Puzzle Pieces collected	You've found all the Puzzle Pieces in the game! Nothing's too hidden for a Kong!
+DKCTF_37	200% achieved	You've achieved 200%! Hard mode? That wasn't so hard!
+DKCTF_38	Obtained everything	WOW! You have done it all! You are the ultimate Kong!
+DKCTF_41	Music gallery filled	You've filled the music gallery! Music to your ears!
+DKCTF_42	Image gallery filled	You've filled the image gallery! Pretty!
+DKCTF_43	Diorama gallery filled	You've filled the diorama gallery! You could stare at it for days!
+DKCTF_48	Figurine gallery filled	You've filled the figurine gallery! Awesome collection!
+DKCTF_40	All galleries filled	You've filled all the Extras galleries! Master of Extras!
+DKCTF_11	First Bronze Medal	You got a Bronze Medal! Dipping your toe in the water!
+DKCTF_12	First Silver Medal	You got a Silver Medal! Getting there!
+DKCTF_13	First Gold Medal	You got a Gold Medal! Whoa there, speedy!
+DKCTF_14	First Shiny Gold Medal	You got a Shiny Gold Medal! It's so shiny!!
+DKCTF_15	All Bronze Medals	You got at least a Bronze Medal in each level! Well on your way!
+DKCTF_16	All Silver Medals	You got at least a Silver Medal in each level! No small feat!
+DKCTF_17	All Gold Medals	You got at least a Gold Medal in every level! Kongs love gold!
+DKCTF_18	All Shiny Gold Medals	You've got a SHINY Gold Medal in every level! Gah! Too bright!!
+DKCTF_44	100 coins spent	You've spent 100 coins! Big spender here!
+DKCTF_45	1,000 coins spent	You've spent 1,000 coins! Where do you find them all?!
+DKCTF_47	Purchased every item	You've purchased every item! You never know when you'll need 'em!
+DKCTF_30	Used every item	You've used one of every item! Kong of all trades!
+DKCTF_46	Visited every shop	You've visited Funky on every island! Funky's happy to see ya!
+DKCTF_39	Autopost	You turned on autoposting! Share your successes with the world!
+DKCTF_21	Ultimate Kong POW	You defeated 7 enemies with a single Kong POW! Go teamwork!
+DKCTF_03	3 consecutive bops	You bopped 3 creatures in a row! Look, Ma, no ground!
+DKCTF_04	6 consecutive bops	You bopped 6 creatures in a row! Who needs to touch the ground?!
+DKCTF_05	9 consecutive bops	You bopped 9 creatures in a row! The floor is lava!
+DKCTF_06	12 consecutive bops	You bopped 12 creatures in a row! Whoa! Breakthrough bopping bravery!
+DKCTF_24	5,000 bananas collected	You've collected 5,000 bananas! Can never have too many bananas!
+DKCTF_26	1,000 coins collected	You've collected 1,000 coins! Funky will be happy to take these off your hands!
+DKCTF_25	500 balloons collected	You've collected 500 balloons! Where do you keep all these?!
+DKCTF_07	500 bops	You've bopped creatures 500 times! Bop all those things!
+DKCTF_08	50 triple-bop combos	You've done 50 triple-bop combos! Ya! Woohoo!! Yahoo!!!
+DKCTF_20	100 Kong POWs	You've performed a Kong POW 100 times! Teaming up to take on anyone!
+DKCTF_23	Threw 100 creatures	You've thrown 100 creatures! Putting those big arms to use!
+DKCTF_22	10,000 Cane Jumps	Whoa! You've used Cranky's Cane Jump 10,000 times! Hop to it, gramps!
+DKCTF_02	500 Rambi blocks destroyed	You have destroyed 500 Rambi blocks! Rhinos are stronger than stone!
+DKCTF_19	100 Slot Machine Barrel hits	You've hit Slot Machine Barrels 100 times! Those barrels never knew what hit 'em!

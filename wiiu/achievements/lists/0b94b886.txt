@@ -1,0 +1,51 @@
+# Mass Effect 3 Special Edition
+ME3_01	Driven	Return to active duty.
+ME3_02	Bringer of War	Chase down an assassin.
+ME3_03	Mobilizer	Bring a veteran officer on board.
+ME3_04	World Shaker	Destroy an Atlas dropped from orbit.
+ME3_05	Pathfinder	Explore a lost city.
+ME3_06	Tunnel Rat	Survive the swarm.
+ME3_07	Party Crasher	Sabotage a dreadnought.
+ME3_08	Hard Target	Call in an orbital strike.
+ME3_09	Saboteur	Take out a group of fighter squadrons.
+ME3_10	Arbiter	Settle a political stand-off.
+ME3_11	Last Witness	Recover ancient technology.
+ME3_12	Executioner	Beat an old enemy.
+ME3_13	Well Connected	Send a warning across the galaxy.
+ME3_14	Fact Finder	Uncover the monstrous origin of an enemy.
+ME3_15	Liberator	Stop a Cerberus kidnapping.
+ME3_16	Problem Solver	Evacuate a science facility.
+ME3_17	Patriot	Launch the final assault.
+ME3_18	Legend	Finish the campaign.
+ME3_19	Shopaholic	Visit a store in the campaign.
+ME3_20	Master and Commander	Bring most of your Galaxy at War assets to the final battle.
+ME3_21	Lost and Found	Send 10 probes to recover people or resources in Reaper territory.
+ME3_22	Long Service Medal	Finish the game twice, or once with a Mass Effect 2 import.
+ME3_23	Insanity	Finish the game on Insanity without lowering the difficulty after leaving Earth.
+ME3_24	A Personal Touch	Modify a weapon.
+ME3_25	Paramour	Start or rekindle a romance.
+ME3_26	Combined Arms	Pull off 50 biotic combos or tech bursts in any mix.
+ME3_27	Focused	Evolve any power to rank 6.
+ME3_28	Recruit	Kill 250 enemies.
+ME3_29	Soldier	Kill 1,000 enemies.
+ME3_30	Veteran	Kill 5,000 enemies.
+ME3_31	Bruiser	Kill 100 enemies with melee attacks.
+ME3_32	Untouchable	Escape a Reaper on the galaxy map.
+ME3_33	Defender	Reach full readiness in every theatre of war.
+ME3_34	Overload Specialist	Overload the shields of 100 enemies.
+ME3_35	Sky High	Lift 100 enemies off the ground with powers.
+ME3_36	Pyromaniac	Set 100 enemies on fire with powers.
+ME3_37	Eye of the Hurricane	Kill a Brute while it charges at you.
+ME3_38	Mail Slot	Kill 10 Guardians with headshots from the front while their shields are up.
+ME3_39	Hijacker	Take over an Atlas mech.
+ME3_40	Giant Killer	Beat a Harvester.
+ME3_41	Enlisted	Customise your character in the campaign, or make a multiplayer character.
+ME3_42	Tour of Duty	Finish every N7 mission, or every multiplayer map.
+ME3_43	Always Prepared	Get two suits of armour that can't be customised.
+ME3_44	Tourist	Finish two N7 missions, or one multiplayer match.
+ME3_45	Explorer	Finish five N7 missions, or three multiplayer matches.
+ME3_46	Gunsmith	Upgrade any weapon to level 10.
+ME3_47	Almost There	Reach level 50 in the campaign, or level 15 in multiplayer.
+ME3_48	Peak Condition	Reach level 60 in the campaign, or level 20 in multiplayer.
+ME3_49	Battle-Scarred	Import a Mass Effect 3 character, or promote a multiplayer character to Galaxy at War.
+ME3_50	Unwavering	Finish every campaign mission on Insanity, or every multiplayer map on Gold.
