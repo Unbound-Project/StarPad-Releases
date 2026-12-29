@@ -59,6 +59,8 @@ StarPad currently supports **48 games** with **2,332 achievements** between them
 
 StarPad needs a Wii U running Aroma. Download the zip from the [latest release](https://github.com/Unbound-Project/StarPad-Releases/releases/latest) and extract it to the root of your SD card, then turn the console on. After that, StarPad updates itself.
 
+**The first start needs an internet connection.** StarPad downloads its games (about 56 MB), which takes a few minutes. After that it checks for new and changed games each time it starts, and only downloads those.
+
 ## Reporting issues
 
 This project is still in development, so there will be issues. If you run into any, please report them so we can make StarPad great for launch.
